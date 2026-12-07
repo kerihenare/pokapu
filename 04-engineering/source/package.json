@@ -19,14 +19,14 @@
     "typecheck": "tsc --noEmit && pnpm --recursive --if-present typecheck"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@vitest/browser-playwright": "^5.1.0",
-    "oxfmt": "0.77.0",
-    "oxlint": "^1.92.0",
-    "oxlint-tsgolint": "^7.0.2006",
-    "playwright": "1.65.0",
+    "@types/node": "^26.6.11",
+    "@vitest/browser-playwright": "^5.1.2",
+    "oxfmt": "0.80.0",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "playwright": "1.65.1",
     "typescript": "7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=26"
